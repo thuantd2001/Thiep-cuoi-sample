@@ -18,7 +18,7 @@ window.WEDDING_CONFIG = {
   couple: {
     monogram: "Q & H",
     groom: {
-      fullName: "Nguyễn Đức Thuận",
+      fullName: "Trần Đức Thuận",
       shortName: "Đức Thuận",
       order: "Trưởng Nam",
       bio: "Một người đàn ông điềm đạm, yêu kiến trúc cổ và những tách trà sen buổi sớm. Điều may mắn nhất của anh là tìm thấy bến đỗ bình yên mang tên Mai Linh.",
@@ -28,7 +28,7 @@ window.WEDDING_CONFIG = {
       familyAddress: "Phố Hàng Đào, Quận Hoàn Kiếm, Hà Nội",
     },
     bride: {
-      fullName: "Lê Mai Linh",
+      fullName: "Nguyễn Mai Linh",
       shortName: "Mai Linh",
       order: "Thứ Nữ",
       bio: "Cô gái dịu dàng yêu nghệ thuật thủ công, hoa sen trắng và những chuyến đi chậm rãi. Với em, hạnh phúc giản đơn là được cùng anh đi qua mọi mùa trong năm.",

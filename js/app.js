@@ -86,7 +86,11 @@
 
     const envCouple = $("#envelope-couple-names");
     if (envCouple) {
-      envCouple.innerHTML = `${escapeHtml(couple.groom.shortName)} <span>&amp;</span> ${escapeHtml(couple.bride.shortName)}`;
+      envCouple.innerHTML = `<span class="couple-name-part">${escapeHtml(
+        couple.groom.shortName
+      )}</span><span class="couple-amp">&amp;</span><span class="couple-name-part">${escapeHtml(
+        couple.bride.shortName
+      )}</span>`;
     }
     setText("envelope-date-text", weddingDate.displayShort);
 

@@ -23,9 +23,9 @@
   --ink-muted: #5C4B46;
   --ink-soft: #85746E;
 
-  /* Typography */
-  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
-  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  /* Typography — Bộ font tối ưu hoàn hảo cho dấu Tiếng Việt */
+  --font-display: "Playfair Display", "Lora", Georgia, serif;
+  --font-serif: "Lora", "Playfair Display", Georgia, serif;
   --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
 
   /* Layout & Motion */
@@ -244,9 +244,9 @@ button {
 
 .section-title {
   font-family: var(--font-display);
-  font-size: clamp(2.15rem, 4.4vw, 3.25rem);
+  font-size: clamp(1.95rem, 4vw, 2.95rem);
   font-weight: 600;
-  line-height: 1.18;
+  line-height: 1.2;
   color: var(--crimson-deep);
   letter-spacing: 0.01em;
 }
@@ -257,10 +257,10 @@ button {
 
 .section-quote {
   margin-top: 16px;
-  font-family: var(--font-display);
+  font-family: var(--font-serif);
   font-style: italic;
-  font-size: clamp(1.1rem, 1.8vw, 1.28rem);
-  line-height: 1.65;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.75;
   color: var(--ink-muted);
 }
 
@@ -432,9 +432,9 @@ button {
 }
 
 .envelope-guest-name {
-  font-family: var(--font-display);
+  font-family: var(--font-serif);
   font-style: italic;
-  font-size: clamp(1.45rem, 4vw, 1.8rem);
+  font-size: clamp(1.25rem, 3.6vw, 1.55rem);
   font-weight: 500;
   color: #FFF8EC;
   margin-bottom: 18px;
@@ -458,18 +458,28 @@ button {
 
 .envelope-couple {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 6vw, 2.7rem);
+  font-size: clamp(1.75rem, 5.2vw, 2.35rem);
   font-weight: 600;
-  line-height: 1.15;
+  line-height: 1.25;
   color: var(--gold-light);
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 10px;
 }
 
-.envelope-couple span {
+.envelope-couple .couple-name-part {
+  white-space: nowrap;
+}
+
+.envelope-couple .couple-amp,
+.envelope-couple span:not(.couple-name-part) {
+  font-family: var(--font-serif);
   font-style: italic;
   font-weight: 400;
   color: #FFF4DF;
-  margin: 0 4px;
 }
 
 .envelope-date {
@@ -858,10 +868,10 @@ button {
 
 .hero-names {
   font-family: var(--font-display);
-  font-size: clamp(3rem, 7.6vw, 5.8rem);
-  font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: 0.02em;
+  font-size: clamp(2.5rem, 6.4vw, 4.9rem);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: 0.01em;
   color: #FFF9EE;
   text-shadow: 0 8px 32px rgba(24, 3, 3, 0.55);
   display: flex;
