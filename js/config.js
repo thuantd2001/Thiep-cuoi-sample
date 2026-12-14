@@ -16,7 +16,7 @@ window.WEDDING_CONFIG = {
 
   // Thông tin cặp đôi
   couple: {
-    monogram: "Q & H",
+    monogram: "T & L",
     groom: {
       fullName: "Trần Đức Thuận",
       shortName: "Đức Thuận",
