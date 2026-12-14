@@ -554,6 +554,30 @@
       if (e.target === lightbox) closeLightbox();
     });
 
+    // Hỗ trợ vuốt trái/phải chuyển ảnh trên điện thoại
+    let touchStartX = 0;
+    lightbox.addEventListener(
+      "touchstart",
+      (e) => {
+        touchStartX = e.changedTouches[0]?.clientX || 0;
+      },
+      { passive: true }
+    );
+    lightbox.addEventListener(
+      "touchend",
+      (e) => {
+        const deltaX = (e.changedTouches[0]?.clientX || 0) - touchStartX;
+        if (Math.abs(deltaX) > 45) {
+          currentGalleryIdx =
+            deltaX < 0
+              ? (currentGalleryIdx + 1) % CONFIG.gallery.length
+              : (currentGalleryIdx - 1 + CONFIG.gallery.length) % CONFIG.gallery.length;
+          updateLightboxImage();
+        }
+      },
+      { passive: true }
+    );
+
     document.addEventListener("keydown", (e) => {
       if (lightbox.hidden) return;
       if (e.key === "Escape") closeLightbox();
